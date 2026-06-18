@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio profesional de Rick Grimes — QA Automatizador especializado en Playwright (Web + API), TypeScript, Docker y CI/CD con GitHub Actions.">
+<meta property="og:title" content="Rick Grimes | QA Automatizador">
+<meta property="og:description" content="QA Automatizador especializado en Playwright, TypeScript, Docker y CI/CD. Construyo calidad automatizada de extremo a extremo.">
+<meta property="og:image" content="https://rick-grimes-qa-automation.github.io/perfil.jpeg">
+<meta property="og:type" content="website">
+<title>Rick Grimes | QA Automatizador</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rick Grimes",
+  "jobTitle": "QA Automatizador",
+  "url": "https://rick-grimes-qa-automation.github.io",
+  "sameAs": [
+    "https://github.com/rick-grimes-qa-automation",
+    "https://linkedin.com/in/rickgrimes"
+  ],
+  "knowsAbout": ["Playwright", "TypeScript", "Docker", "CI/CD", "GitHub Actions", "API Testing", "End-to-End Testing"]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:    #07110B;
+  --card:  #0D1117;
+  --border:#21262D;
+  --green: #01C96E;
+  --white: #FFFFFF;
+  --gray:  #8B949E;
+  --text:  #C9D1D9;
+  --blue:  #58A6FF;
+  --orange:#F78166;
+  --purple:#BC8CFF;
+  --font:  'Montserrat', sans-serif;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;}
+
+.container{max-width:960px;margin:0 auto;padding:0 24px;}
+section{padding:80px 0;}
+
+h2{font-size:clamp(1.6rem,3vw,2rem);color:var(--white);margin-bottom:12px;position:relative;display:inline-block;}
+h2::after{content:'';display:block;width:60%;height:3px;background:var(--green);margin-top:6px;border-radius:2px;}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;}
+.hero .avatar{width:140px;height:140px;border-radius:50%;border:3px solid var(--green);margin:0 auto 24px;background:linear-gradient(135deg,var(--green),#163321);display:flex;align-items:center;justify-content:center;font-size:3rem;font-weight:800;color:var(--white);overflow:hidden;}
+.hero .avatar img{width:100%;height:100%;object-fit:cover;}
+.hero h1{font-size:clamp(2rem,5vw,3rem);font-weight:800;color:var(--white);margin-bottom:8px;}
+.hero h1 span{color:var(--green);}
+.hero .tagline{font-size:1.1rem;color:var(--gray);font-weight:200;font-style:italic;margin-bottom:20px;}
+.hero .open-to-work{display:inline-flex;align-items:center;gap:8px;background:rgba(1,201,110,0.12);border:1px solid var(--green);padding:8px 20px;border-radius:24px;font-size:0.88rem;color:var(--green);font-weight:600;margin-bottom:28px;}
+.hero .open-to-work .dot{width:10px;height:10px;background:var(--green);border-radius:50%;animation:pulse 2s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:0.5;transform:scale(0.8);}}
+.hero .hero-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.hero .hero-links a{color:var(--white);text-decoration:none;padding:10px 22px;border:1px solid var(--border);border-radius:8px;font-size:0.9rem;transition:all 0.3s;display:flex;align-items:center;gap:6px;}
+.hero .hero-links a:hover{border-color:var(--green);background:rgba(1,201,110,0.08);color:var(--green);}
+
+/* SOBRE MI */
+.about p{font-size:1.05rem;color:var(--text);max-width:700px;margin-bottom:18px;}
+.about .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:24px;}
+.about .high-item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;text-align:center;}
+.about .high-item .num{font-size:2rem;font-weight:800;color:var(--green);display:block;}
+.about .high-item .label{font-size:0.82rem;color:var(--gray);margin-top:4px;}
+
+/* SKILLS */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:14px;}
+.skill-badge{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;transition:all 0.3s;}
+.skill-badge:hover{border-color:var(--green);transform:translateY(-2px);}
+.skill-badge .icon{font-size:1.8rem;margin-bottom:8px;display:block;}
+.skill-badge .name{font-weight:600;font-size:0.85rem;color:var(--white);}
+.skill-badge .level{font-size:0.7rem;color:var(--gray);margin-top:2px;}
+
+/* FRAMEWORKS */
+.fw-grid{display:flex;gap:12px;flex-wrap:wrap;}
+.fw-badge{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:20px;font-size:0.82rem;font-weight:600;}
+.fw-badge.g{background:rgba(1,201,110,0.15);color:var(--green);border:1px solid rgba(1,201,110,0.3);}
+.fw-badge.b{background:rgba(88,166,255,0.15);color:var(--blue);border:1px solid rgba(88,166,255,0.3);}
+.fw-badge.p{background:rgba(188,140,255,0.15);color:var(--purple);border:1px solid rgba(188,140,255,0.3);}
+.fw-badge.o{background:rgba(247,129,102,0.15);color:var(--orange);border:1px solid rgba(247,129,102,0.3);}
+
+/* PROYECTOS */
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+.proj-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:24px;transition:all 0.3s;display:flex;flex-direction:column;}
+.proj-card:hover{border-color:var(--green);transform:translateY(-4px);}
+.proj-card .proj-header{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+.proj-card .proj-icon{font-size:1.6rem;}
+.proj-card h3{font-size:1.05rem;color:var(--blue);font-weight:700;}
+.proj-card p{font-size:0.88rem;color:var(--gray);flex:1;margin-bottom:16px;}
+.proj-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;}
+.proj-card .tag{font-size:0.68rem;padding:3px 8px;border-radius:10px;font-weight:600;}
+.proj-card .tag.ts{background:rgba(49,120,198,0.2);color:#3178C6;}
+.proj-card .tag.pl{background:rgba(1,201,110,0.2);color:var(--green);}
+.proj-card .tag.dk{background:rgba(36,150,237,0.2);color:#2496ED;}
+.proj-card .tag.ci{background:rgba(88,166,255,0.2);color:var(--blue);}
+.proj-card .tag.al{background:rgba(253,179,67,0.2);color:#FDB343;}
+.proj-card .tag.pm{background:rgba(188,140,255,0.2);color:var(--purple);}
+.proj-card .proj-link{color:var(--green);text-decoration:none;font-size:0.85rem;font-weight:600;display:inline-flex;align-items:center;gap:4px;margin-top:auto;}
+.proj-card .proj-link:hover{text-decoration:underline;}
+
+/* SELECTORS ROW */
+.selectors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+.info-label{display:block;font-weight:600;color:var(--white);font-size:0.9rem;margin-bottom:8px;}
+.info-value{padding:12px 0;color:var(--text);font-size:0.95rem;}
+
+/* CONTACTO */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+.contact-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px;text-align:center;transition:all 0.3s;text-decoration:none;color:var(--text);}
+.contact-card:hover{border-color:var(--green);}
+.contact-card .c-icon{font-size:1.8rem;display:block;margin-bottom:10px;}
+.contact-card .c-label{font-size:0.82rem;color:var(--gray);}
+.contact-card .c-value{font-weight:600;color:var(--white);font-size:0.95rem;margin-top:4px;word-break:break-all;}
+
+/* FOOTER */
+footer{text-align:center;padding:40px 0;border-top:1px solid var(--border);color:var(--gray);font-size:0.82rem;}
+
+/* ANIMATIONS */
+.fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  section{padding:50px 0;}
+  .hero .hero-links{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="avatar">
+      <img src="perfil.jpeg" alt="Foto de Rick Grimes" onerror="this.style.display='none';this.parentElement.textContent='RG';">
+    </div>
+    <div class="open-to-work" aria-label="Disponible para trabajar">
+      <span class="dot" aria-hidden="true"></span>
+      Open to Work
+    </div>
+    <h1>Rick <span>Grimes</span></h1>
+    <p class="tagline">QA Automatizador — Construyo calidad automatizada de extremo a extremo</p>
+    <div class="hero-links">
+      <a href="https://github.com/rick-grimes-qa-automation" target="_blank" rel="noopener" aria-label="GitHub">
+        <span aria-hidden="true">&#9906;</span> GitHub
+      </a>
+      <a href="https://linkedin.com/in/rickgrimes" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <span aria-hidden="true">&#9654;</span> LinkedIn
+      </a>
+      <a href="mailto:rick@email.com" aria-label="Email">&#9993; rick@email.com</a>
+      <a href="cv-rick-grimes.pdf" download aria-label="Descargar CV en PDF">&#128196; Descargar CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MI -->
+<section class="about fade-in" id="sobre-mi">
+  <div class="container">
+    <h2>Sobre mi</h2>
+    <p>QA Automatizador con experiencia en diseno e implementacion de frameworks de pruebas automatizadas para aplicaciones web y APIs REST. Especializado en Playwright con TypeScript, integracion continua con GitHub Actions y ejecucion de pruebas en entornos containerizados con Docker.</p>
+    <p>Mi enfoque combina buenas practicas de desarrollo (POM, POO, patrones de diseno) con una vision estrategica de calidad. Creo suites de pruebas mantenibles, escalables y con reportes claros que facilitan la toma de decisiones.</p>
+    <div class="highlights">
+      <div class="high-item"><span class="num">2+</span><span class="label">Anos de experiencia</span></div>
+      <div class="high-item"><span class="num">10+</span><span class="label">Proyectos automatizados</span></div>
+      <div class="high-item"><span class="num">200+</span><span class="label">Casos de prueba</span></div>
+      <div class="high-item"><span class="num">4</span><span class="label">Frameworks</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="fade-in" id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9654;</span><span class="name">Playwright Web</span><span class="level">Avanzado</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9733;</span><span class="name">Playwright API</span><span class="level">Avanzado</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9881;</span><span class="name">Docker</span><span class="level">Intermedio</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9729;</span><span class="name">GitHub Actions</span><span class="level">Intermedio</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9883;</span><span class="name">CI/CD</span><span class="level">Intermedio</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9729;</span><span class="name">AWS</span><span class="level">Basico</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#127760;</span><span class="name">GitHub Pages</span><span class="level">Avanzado</span></div>
+      <div class="skill-badge"><span class="icon" aria-hidden="true">&#9993;</span><span class="name">API Testing</span><span class="level">Avanzado</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FRAMEWORKS -->
+<section class="fade-in" id="frameworks">
+  <div class="container">
+    <h2>Frameworks que manejo</h2>
+    <div class="fw-grid">
+      <span class="fw-badge g">Playwright</span>
+      <span class="fw-badge b">TypeScript</span>
+      <span class="fw-badge p">POM</span>
+      <span class="fw-badge g">Allure Report</span>
+      <span class="fw-badge o">Docker</span>
+      <span class="fw-badge b">GitHub Actions</span>
+      <span class="fw-badge p">REST API</span>
+      <span class="fw-badge o">CI/CD</span>
+    </div>
+  </div>
+</section>
+
+<!-- ESTADO LABORAL + IDIOMAS -->
+<section class="fade-in" id="estado">
+  <div class="container">
+    <div class="selectors">
+      <div class="selector">
+        <span class="info-label">Estado Laboral</span>
+        <span class="info-value" style="display:flex;align-items:center;gap:8px;color:var(--green);font-weight:600;font-size:1rem;">
+          <span style="width:10px;height:10px;background:var(--green);border-radius:50%;"></span>
+          Disponibilidad inmediata
+        </span>
+      </div>
+      <div class="selector">
+        <span class="info-label">Idiomas</span>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:4px;">
+          <span class="fw-badge g">Español — Nativo</span>
+          <span class="fw-badge b">Inglés — B1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="fade-in" id="proyectos">
+  <div class="container">
+    <h2>Proyectos</h2>
+    <div class="proj-grid">
+      <div class="proj-card">
+        <div class="proj-header">
+          <span class="proj-icon" aria-hidden="true">&#9881;</span>
+          <h3>playwright-api-github</h3>
+        </div>
+        <p>Framework de automatizacion de la API de GitHub con Playwright + TypeScript + POO. Incluye validacion de schemas JSON y data-driven testing.</p>
+        <div class="tags">
+          <span class="tag pl">Playwright</span>
+          <span class="tag ts">TypeScript</span>
+          <span class="tag pm">POO</span>
+        </div>
+        <a href="https://github.com/rick-grimes-qa-automation/playwright-api-github" target="_blank" rel="noopener" class="proj-link">Ver en GitHub &#8594;</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-header">
+          <span class="proj-icon" aria-hidden="true">&#127760;</span>
+          <h3>playwright-e2e-api-suite</h3>
+        </div>
+        <p>Framework integrado Web + API con Playwright. POM, POO, ejecucion en paralelo y reportes Allure. Cubre flujos completos end-to-end.</p>
+        <div class="tags">
+          <span class="tag pl">Playwright</span>
+          <span class="tag ts">TypeScript</span>
+          <span class="tag pm">POM</span>
+          <span class="tag al">Allure</span>
+        </div>
+        <a href="https://github.com/rick-grimes-qa-automation/playwright-e2e-api-suite" target="_blank" rel="noopener" class="proj-link">Ver en GitHub &#8594;</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-header">
+          <span class="proj-icon" aria-hidden="true">&#9878;</span>
+          <h3>ci-cd-qa-pipeline</h3>
+        </div>
+        <p>Pipeline de CI/CD con GitHub Actions para ejecucion automatica de tests en cada push/PR. Reportes Allure y notificaciones integradas.</p>
+        <div class="tags">
+          <span class="tag ci">GitHub Actions</span>
+          <span class="tag dk">Docker</span>
+          <span class="tag al">Allure</span>
+        </div>
+        <a href="https://github.com/rick-grimes-qa-automation/ci-cd-qa-pipeline" target="_blank" rel="noopener" class="proj-link">Ver en GitHub &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="fade-in" id="contacto">
+  <div class="container">
+    <h2>Contacto</h2>
+    <div class="contact-grid">
+      <a href="mailto:rick@email.com" class="contact-card" aria-label="Enviar email a rick@email.com">
+        <span class="c-icon" aria-hidden="true">&#9993;</span>
+        <span class="c-label">Email</span>
+        <span class="c-value">rick@email.com</span>
+      </a>
+      <a href="https://linkedin.com/in/rickgrimes" target="_blank" rel="noopener" class="contact-card" aria-label="Perfil de LinkedIn">
+        <span class="c-icon" aria-hidden="true">&#9654;</span>
+        <span class="c-label">LinkedIn</span>
+        <span class="c-value">linkedin.com/in/rickgrimes</span>
+      </a>
+      <a href="https://github.com/rick-grimes-qa-automation" target="_blank" rel="noopener" class="contact-card" aria-label="Perfil de GitHub">
+        <span class="c-icon" aria-hidden="true">&#9906;</span>
+        <span class="c-label">GitHub</span>
+        <span class="c-value">rick-grimes-qa-automation</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Rick Grimes — QA Automatizador. Construido con HTML + CSS + JS puro.</p>
+  </div>
+</footer>
+
+<script>
+/* Scroll reveal animations */
+const fadeEls = document.querySelectorAll('.fade-in');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+fadeEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
